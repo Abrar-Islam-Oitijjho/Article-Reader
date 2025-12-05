@@ -1,0 +1,8 @@
+ocr_engine: easyocr  # options: easyocr | tesseract
+colpali_threshold: 0.45
+min_region_area: 5000
+save_heatmaps: true
+heatmap_blend_alpha: 0.6
+perform_table_detection: true
+table_min_area: 20000
+embedding_model: sentence-transformers/all-MiniLM-L6-v2

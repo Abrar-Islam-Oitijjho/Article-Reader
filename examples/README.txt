@@ -1,0 +1,1 @@
+Sample PDF files here (e.g., sample.pdf) to run the pipeline.

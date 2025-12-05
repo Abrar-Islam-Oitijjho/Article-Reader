@@ -1,0 +1,14 @@
+torch
+transformers
+colpali-engine
+pdf2image
+pillow
+opencv-python
+easyocr
+pytesseract
+sentence-transformers
+faiss-cpu
+numpy
+tqdm
+pyyaml
+python-Levenshtein
